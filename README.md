@@ -131,4 +131,4 @@ Distribué sous la licence MIT.
 
 ***
 
-© 2026 TAVARDT. Tous droits réservés.
+© 2027 TAVARDT. Tous droits réservés.
